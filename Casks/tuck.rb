@@ -1,6 +1,6 @@
 cask "tuck" do
-  version "0.1.0"
-  sha256 "112cefc032cb1846a861bafcd6cf55ff623df2849c071bbf89625be5ce8dd053"
+  version "0.1.1"
+  sha256 "2fb44f29e64a74c6872b5814eff65fabd22067961e7495d75711f78c29c94216"
 
   url "https://github.com/Iam-shyamrathore/tuck/releases/download/v#{version}/Tuck.dmg"
   name "Tuck"
