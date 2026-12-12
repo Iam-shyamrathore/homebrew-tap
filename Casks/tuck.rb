@@ -5,7 +5,7 @@ cask "tuck" do
   url "https://github.com/Iam-shyamrathore/tuck/releases/download/v#{version}/Tuck.dmg"
   name "Tuck"
   desc "Tiny shelf that lives in your MacBook's notch"
-  homepage "https://tuck-mu.vercel.app/"
+  homepage "https://tuck.shyam.codes/"
 
   depends_on macos: :sonoma
 

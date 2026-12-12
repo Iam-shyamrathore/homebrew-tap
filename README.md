@@ -1,6 +1,6 @@
 # Homebrew Tap for Tuck
 
-Install [Tuck](https://tuck-mu.vercel.app) — a tiny, open-source shelf that lives in your MacBook's notch (no Gatekeeper prompt):
+Install [Tuck](https://tuck.shyam.codes) — a tiny, open-source shelf that lives in your MacBook's notch (no Gatekeeper prompt):
 
 ```bash
 brew tap iam-shyamrathore/tap && brew install --cask --no-quarantine tuck
